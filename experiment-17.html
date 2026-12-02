@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Transforms and Animations</title>
+<style>
+body {
+font-family: Arial;
+text-align: center;
+background-color: #f2f2f2;
+}
+h1 {
+color: blue;
+}
+.container {
+display: flex;
+justify-content: center;
+gap: 30px;
+margin: 40px;
+flex-wrap: wrap;
+}
+.card {
+width: 200px;
+padding: 20px;
+background-color: lightblue;
+border-radius: 10px;
+transition: transform 0.5s;
+}
+.card:hover {
+transform: scale(1.1) rotate(3deg);
+}
+button {
+padding: 10px 20px;
+background-color: blue;
+color: white;
+border: none;
+cursor: pointer;
+transition: background 0.5s,
+transform 0.5s;
+}
+button:hover {
+background-color: orange;
+transform: scale(1.1);
+}
+img {
+width: 100px;
+animation: move 2s infinite alternate;
+}
+@keyframes move {
+from {
+transform: translateX(-50px);
+}
+to {
+transform: translateX(50px);
+}
+}
+</style>
+</head>
+<body>
+<h1>CSS Transforms and Animations</h1>
+<div class="container">
+<div class="card">
+<h3>Card 1</h3>
+<p>Hover to see animation.</p>
+<button>Click Me</button>
+</div>
+<div class="card">
+<h3>Card 2</h3>
+<p>CSS Transition Effect</p>
+<button>Explore</button>
+</div>
+</div>
+<h2>Keyframe Animation</h2>
+<img src="https://via.placeholder.com/100"
+alt="Animated Image">
+</body>
+</html>

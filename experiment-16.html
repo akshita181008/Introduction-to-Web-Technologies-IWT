@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pseudo-Classes and Pseudo-Elements</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 2rem; }
+nav a { display: inline-block; padding: .6rem .9rem; color: #17365d; text-decoration: none; }
+nav a:hover { background: #e8eef6; }       /* pseudo-class */
+nav a:focus { outline: 2px solid #d97706; }
+button:hover { background: #24527a; color: white; }
+li:first-child { font-weight: bold; }      /* pseudo-class */
+h1::before { content: "★ "; color: #d97706; } /* pseudo-element */
+.notice::after { content: " — Updated"; color: #176b36; }
+.notice { border-left: 4px solid #52796f; padding-left: .75rem; }
+</style>
+</head>
+<body>
+<h1>Campus Information</h1>
+<nav aria-label="Page navigation">
+<a href="#events">Events</a>
+<a href="#notices">Notices</a>
+</nav>
+<section id="events">
+<h2>Upcoming Events</h2>
+<ul><li>Web design workshop</li><li>Project exhibition</li><li>Career session</li></ul>
+<button type="button">Explore events</button>
+</section>
+<section id="notices">
+<h2>Notice</h2>
+<p class="notice">Registration is open</p>
+</section>
+</body>
+</html>
